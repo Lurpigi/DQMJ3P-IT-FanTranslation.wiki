@@ -8,11 +8,11 @@ A causa di un bug (DEVO ANCORA VERIFICARE SE IN QUESTA TRADUZIONE FUNZIONA, NEL 
 
 ### Oggetti chiave richiesti (5):
 
-- **Grande Statua del Demone**: Vinci la 5ª battaglia giornaliera all'Edificio Centrale - B2  
-- **Dardo Dorato**: Forziere stealth su un'isola a nord-est in Via Spiritica  
-- **Lapislazzuli**: Forziere stealth nella zona nord-est della Tundra Cupa, circondato da grandi stalagmiti di ghiaccio  
-- **Sfera Bianco-Argentea**: Forziere stealth su un passaggio stretto a nord-ovest del Vulcano Ardente, dietro la Base Segreta  
-- **Sfera Multicolore**: Forziere marrone sotto la base principale a Ground Zero 
+- **Statua Demoniaca**: Vinci la 5ª battaglia giornaliera all'Edificio Centrale - B2  
+- **Gioiello D'Oro**: Forziere stealth su un'isola a nord-est in Via Spiritica  
+- **Gioiello Brillante**: Forziere stealth nella zona nord-est della Tundra Cupa, circondato da grandi stalagmiti di ghiaccio  
+- **Gioiello d'Argento**: Forziere stealth su un passaggio stretto a nord-ovest del Vulcano Ardente, dietro la Base Segreta  
+- **Gioiello Arcobaleno**: Forziere marrone sotto la base principale a Ground Zero 
 
 ### Procedura:
 
