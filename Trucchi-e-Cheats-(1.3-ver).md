@@ -361,7 +361,9 @@ C0000000 00000005
 0000028C 00000000
 DC000000 00000008
 D2000000 00000000
-{Removes daily resitrictions for features such as daily battles, Don Mole or fighting the final boss. NOTE FOR 3DS USERS: replace the C0000000 00000005 line by C0000000 00000006}
+{Removes daily resitrictions for features such as daily battles,
+Don Mole or fighting the final boss. NOTE FOR 3DS USERS: 
+replace the C0000000 00000005 line by C0000000 00000006}
 
 [Grand Estark event fix]
 6010532C 00000000
