@@ -16,13 +16,13 @@ A causa di un bug (DEVO ANCORA VERIFICARE SE IN QUESTA TRADUZIONE FUNZIONA, NEL 
 
 ### Procedura:
 
-1. Parla con **Hogan** (Rory Bellows da DQMJ2) al 1º piano dell’Edificio Centrale  
+1. Parla con **Meck Nick** al 1º piano dell’Edificio Centrale  
 2. Ispeziona la **macchina dell’energia** al 3º piano della Bastiglia di Ferro  
    > ⚠️ In questo punto si verifica il bug: devi selezionare "Sì", ma non appare nessuna scelta. Passa alla versione giapponese o usa il trucco, poi torna alla versione inglese dopo.  
 3. Parla di nuovo con **Hogan**  
-4. Parla con **Ruboro** (Archie Logg da DQMJ2) all’Edificio Centrale - B1  
+4. Parla con **Marcus Logos** all’Edificio Centrale - B1  
 5. Parla con **Leonix** al 1º piano, ti darà la **Sfera di Luce**  
-6. Parla nuovamente con **Ruboro**
+6. Parla nuovamente con **Marcus Logos**
 
 ### Carica la sfera della luce:
 Recati presso le **porte speciali** (ispezionale con il reattore per farle apparire) e parla con il monolite portando con te i seguenti mostri:
@@ -48,7 +48,7 @@ Disponibile dopo aver completato la storia principale.
 ### Come ottenerlo:
 
 - Appare in una **posizione diversa** nel Regno degli Incarnus a seconda del giorno della settimana (data della console).
-- Dopo la **4ª e 7ª vittoria**, parla con **Ruboro** (Edificio Centrale - B1) per ottenere Ruban Hood in cambio dei due oggetti ricevuti.
+- Dopo la **4ª e 7ª vittoria**, parla con **Marcus Logos** (Edificio Centrale - B1) per ottenere Ruban Hood in cambio dei due oggetti ricevuti.
 
 ### Ricompense:
 Dopo averlo ottenuto, continuerà a dare **anelli diversi** ogni giorno. È accompagnato da mostri diversi a seconda del giorno.  
@@ -125,8 +125,8 @@ Disponibile dopo aver completato la storia principale.
 - Formago Bianco a Parco Boscoso (serve sbloccare tutti i Fondude colorati)  
 - Uomo in abito verde (Edificio Centrale - B1)  
 - Fantasma viola nel seminterrato del Giardino dei Senzavita  
-- Martellus in un igloo al Polar Park (combattimento)  
-- Oggetto su un’isola sconosciuta sotto un Leon Leone alato (vicino Vulcano Ardente)  
+- Martellus in un igloo al Parco Polare (combattimento)  
+- Oggetto su un’isola sconosciuta sotto un Leone alato (vicino Vulcano Ardente)  
 - 10.000G al Grimlino all’ingresso del Parco Magma  
 
 Poi torna al lago e combatti di nuovo Crow.
