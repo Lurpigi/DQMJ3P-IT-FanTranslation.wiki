@@ -5,7 +5,7 @@ Il metodo più efficace per ottenere grandi quantità di **esperienza** è l’u
 
 ---
 
-## 💿 Metal Disk
+## 💿 Disco Metallico
 
 - 🎯 **Come ottenerlo**:  
   Si ottiene dopo aver **liberato Silver** dalla **Bara Ghiacciata ** presso il **Cimitero Congelato**, nella zona del **Parco Polare**.
@@ -15,7 +15,7 @@ Il metodo più efficace per ottenere grandi quantità di **esperienza** è l’u
 
 ---
 
-## 📀 Gold Disk
+## 📀 Disco Lucente
 
 - 🎯 **Come ottenerlo**:  
   Si ottiene dopo aver completato la **terza Battaglia Giornaliera** nell' **Edificio Centrale - B2**, disponibile **dopo aver finito la storia principale**.
