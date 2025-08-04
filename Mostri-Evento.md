@@ -1,9 +1,4 @@
 
-## 🐞 NOTE IMPORTANTI
-A causa di un bug (DEVO ANCORA VERIFICARE SE IN QUESTA TRADUZIONE FUNZIONA, NEL CASO MODIFICO LA GUIDA) potrebbe essere necessario passare alla versione giapponese o utilizzare un trucco nella sezione [cheat](https://github.com/Lurpigi/DQMJ3P-IT-FanTranslation/wiki/Trucchi-e-Cheats-(1.3-ver)) per alcuni passaggi. Vedi i dettagli nelle sezioni rilevanti.
-
----
-
 ## 🔑 Evento Estark Supremo
 
 ### Oggetti chiave richiesti (5):
@@ -17,8 +12,7 @@ A causa di un bug (DEVO ANCORA VERIFICARE SE IN QUESTA TRADUZIONE FUNZIONA, NEL 
 ### Procedura:
 
 1. Parla con **Meck Nick** al 1º piano dell’Edificio Centrale  
-2. Ispeziona la **macchina dell’energia** al 3º piano della Bastiglia di Ferro  
-   > ⚠️ In questo punto si verifica il bug: devi selezionare "Sì", ma non appare nessuna scelta. Passa alla versione giapponese o usa il trucco, poi torna alla versione inglese dopo.  
+2. Ispeziona la **macchina dell’energia** al 3º piano della Bastiglia di Ferro e inserisci gli oggetti al suo interno
 3. Parla di nuovo con **Hogan**  
 4. Parla con **Marcus Logos** all’Edificio Centrale - B1  
 5. Parla con **Leonix** al 1º piano, ti darà la **Sfera di Luce**  
