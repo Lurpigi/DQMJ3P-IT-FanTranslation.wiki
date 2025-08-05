@@ -31,7 +31,7 @@ Recati presso le **porte speciali** (ispezionale con il reattore per farle appar
 
 ### Battaglia Finale:
 Combatti **Estark Supremo** sul tetto della Bastiglia Ferro Oscuro. Se lo sconfiggi in 10 turni, si unirà alla tua squadra!  
-🎥 [Video guida](https://www.youtube.com/watch?v=3mg_hL8Yubc)
+🎥 [Video guida](https://www.youtube.com/watch?v=72Gys5wPbR4)
 
 ---
 
@@ -49,7 +49,7 @@ Dopo averlo ottenuto, continuerà a dare **anelli diversi** ogni giorno. È acco
 Attacca principalmente con **morte istantanea**, quindi prepara immunità a questo effetto.
 
 Dove trovarlo:
-![Ruban Hood](https://media.discordapp.net/attachments/1398300964036808786/1400079934025629776/image.png?ex=68909b8c&is=688f4a0c&hm=67b6a453c8243eb766fee8180b5be3d1b6fd91a6e8edd9ac0bd7451956baa7e5&=&format=webp&quality=lossless&width=1731&height=763)
+![Ruban Hood](https://cdn.discordapp.com/attachments/1398300964036808786/1400079934025629776/image.png?ex=689295cc&is=6891444c&hm=c927ca9443ed3802b92181e54751ac539b0c69e94e3dea4c558575f9c33ccdd3&)
 
 ---
 
