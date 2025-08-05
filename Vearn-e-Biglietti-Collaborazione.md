@@ -33,7 +33,6 @@ Sconfiggendo uno di questi mostri, accadrà quanto segue:
 | **Mist Vearn** | 20× **Pietra di Incarnus** |
 | **Re Vearn**   | 3× **Monete di Platino**   |
 
-![Kill Vearn](https://cdn.discordapp.com/attachments/1397544655528267920/1397544655716880394/image.png?ex=68909ce3&is=688f4b63&hm=eaf30661aa4612e9a0afc05186282894502df7b379a49bc46919909fce7238d1&)
 
 ---
 
