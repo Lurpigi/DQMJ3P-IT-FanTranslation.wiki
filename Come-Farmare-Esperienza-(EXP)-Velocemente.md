@@ -1,7 +1,7 @@
 
 Il metodo più efficace per ottenere grandi quantità di **esperienza** è l’utilizzo di **dischi speciali**:  
-- **Disco di Metallo (Metal Disk)**  
-- **Disco d’Oro (Gold Disk)**
+- **Disco Metallico**  
+- **Disco Lucente**
 
 ---
 
