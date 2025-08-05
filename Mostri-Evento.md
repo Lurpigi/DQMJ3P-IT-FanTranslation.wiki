@@ -49,7 +49,7 @@ Dopo averlo ottenuto, continuerà a dare **anelli diversi** ogni giorno. È acco
 Attacca principalmente con **morte istantanea**, quindi prepara immunità a questo effetto.
 
 Dove trovarlo:
-![Ruban Hood](https://cdn.discordapp.com/attachments/1398300964036808786/1400079934025629776/image.png?ex=689295cc&is=6891444c&hm=c927ca9443ed3802b92181e54751ac539b0c69e94e3dea4c558575f9c33ccdd3&)
+<img width="1923" height="848" alt="image" src="https://github.com/user-attachments/assets/31057644-44d9-4f30-bb3a-1ae1e43e3df5" />
 
 ---
 
@@ -103,7 +103,7 @@ Disponibile dopo la storia principale.
 - Alla **2ª e 4ª vittoria**, ottieni oggetti chiave → vai da **Ruboro** (Edificio Centrale - B1) per ottenerlo
 - Dopo averlo sbloccato, il ciclo ricomincia dal giorno 1 e riceverai **3 Pietre di Incarnus** ogni volta
 
-![Re Sanguinis](https://media.discordapp.net/attachments/1397669058094043177/1397669059092283666/image.png?ex=689067ff&is=688f167f&hm=09b707464b48a97a69aa7cdbc089a61f9602fb38f17fc992bc2b4905aa50c093&=&format=webp&quality=lossless&width=1022&height=954)
+<img width="1200" height="1120" alt="image" src="https://github.com/user-attachments/assets/2a240b18-050d-4d65-8a37-6ba429d789dd" />
 
 ---
 
@@ -134,7 +134,7 @@ Parla di nuovo con Crow, raccogli **6 tesori nascosti** nel Regno degli Incarnus
 
 Combatti Crow un’ultima volta per ottenerlo.
 
-![CC](https://media.discordapp.net/attachments/1397668938376282213/1397668939546497088/image.png?ex=689067e2&is=688f1662&hm=e8e7fd4991ba2e9921a07aff9bbc8f4a10544f4dfe3e607b6a65601d7ddbe457&=&format=webp&quality=lossless&width=720&height=432)
+<img width="800" height="480" alt="image" src="https://github.com/user-attachments/assets/a85b3a59-f2c7-407d-88ba-4052b0dd0e16" />
 
 ---
 
@@ -145,7 +145,7 @@ Disponibile dopo aver completato la storia principale.
 ### Posizione:
 In una **buca** nel Regno degli Incarnus.  
 
-![Don Mole](https://media.discordapp.net/attachments/1397668647702368387/1397668648046559402/image.png?ex=6890679d&is=688f161d&hm=691dbd80224eb24e49db9d8e44332e6afdaffb6b5111fc7f20c294c42aa3482a&=&format=webp&quality=lossless&width=360&height=274)
+<img width="400" height="304" alt="image" src="https://github.com/user-attachments/assets/f057ebad-1a67-49b3-b79e-055915a8f8be" />
 
 ### Regole minigioco:
 
