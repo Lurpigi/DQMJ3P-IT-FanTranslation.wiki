@@ -82,10 +82,10 @@ Disponibile dopo la storia principale.
 ### Raccogli questi 5 oggetti speciali (porte speciali con reattore):
 
 - **Prati Silenziosi**: Sconfiggi Robocentauro e Cybercentauro nel lato ovest  
-- **Città Perduta**: Sconfiggi i Traumatizzator a sud  
+- **Città Perduta**: Sconfiggi il Traumatizzator aureo e il Traumatizzator a sud  
 - **Via Spiritica**: In un forziere marrone a ovest  
-- **Tundra Cupa**: Sconfiggi Rovina e prendi l’oggetto nel centro del Polar Park  
-- **Bastiglia di Ferro**: Sconfiggi il Dragone nero a sud  
+- **Tundra Cupa**: Sconfiggi Rovina e prendi l’oggetto nel centro del Parco Polare  
+- **Bastiglia di Ferro**: Sconfiggi la Nebulosa Oscura e il Mechadrago a sud  
 
 ### Dopo:
 Vai alla porta speciale del **Vulcano Ardente** e risveglia il robot. Se lo sconfiggi in 5 turni, si unirà alla tua squadra.  
