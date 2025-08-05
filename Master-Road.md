@@ -5,7 +5,7 @@ Esistono **6 Master Road**, con difficoltà variabile.
 Per accedervi, è necessario possedere una **pietra speciale** specifica per ciascuna zona.
 
 
-![Reference Image](https://cdn.discordapp.com/attachments/1397654499505606840/1397654499711123506/world.png?ex=68905a6f&is=688f08ef&hm=bf227759deaab2e9f47927fa8ff1ea20bad9350ba55d6d53c180405a129241aa&)
+<img width="700" height="540" alt="image" src="https://github.com/user-attachments/assets/e2fe92ad-a6de-4568-abea-6f7a91897d70" />
 
 ## 🗺️ Elenco Master Road
 
