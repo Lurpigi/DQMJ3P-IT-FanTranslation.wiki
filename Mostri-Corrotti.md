@@ -31,5 +31,5 @@ Tuttavia, dato che **gli oggetti chiave si ottengono una sola volta**, avrai tre
 
 ## 📍 Posizioni: Anima di mostro corrotto e Pure Darkonium
 
-![Mostri corrotti](https://cdn.discordapp.com/attachments/1396905456940749000/1396905457645523125/image.png?ex=689043d6&is=688ef256&hm=fe288d2af86ad542e40dbc390b9555e0d09dab073aee6ab688649218c76e9fb7&)
+<img width="1500" height="597" alt="image" src="https://github.com/user-attachments/assets/4b464e34-0c89-4047-b1a4-8ad2b18c05f7" />
 
