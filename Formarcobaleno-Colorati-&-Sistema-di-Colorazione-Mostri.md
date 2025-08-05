@@ -16,7 +16,7 @@ Una volta trovati tutti e 5, partirà una **cutscene** che sbloccherà una nuova
 
 Posizione dei formaghi colorati:
 
-![Formaghi colorati](https://cdn.discordapp.com/attachments/1396885867062104140/1396885867653628065/image.png?ex=68903197&is=688ee017&hm=c8886480821aafc87e86f7615c4d32905d88d504885f1a8cebc941308da62d44&)
+<img width="2238" height="580" alt="image" src="https://github.com/user-attachments/assets/9526cb23-063c-4d12-be78-c19ef6120b91" />
 
 ---
 
