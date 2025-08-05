@@ -61,7 +61,7 @@ Richiede l’**aggiornamento 1.3** e aver vinto una battaglia giornaliera + sblo
 - **Chiu**: Si trova a **Edificio Centrale - B2**
 
 ### Brass:
-Parlagli dopo aver sbloccato **almeno 182 mostri di rango S** nel tuo archivio.
+Parlagli dopo aver sbloccato **almeno 182 mostri di rango S** nella libreria.
 
 ### Chiu:
 Devi avere in squadra i seguenti 3 mostri **con i nomi giapponesi precisi**:
