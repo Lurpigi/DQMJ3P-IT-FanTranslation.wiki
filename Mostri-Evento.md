@@ -13,7 +13,7 @@
 
 1. Parla con **Meck Nick** al 1º piano dell’Edificio Centrale  
 2. Ispeziona la **macchina dell’energia** al 3º piano della Bastiglia di Ferro e inserisci gli oggetti al suo interno
-3. Parla di nuovo con **Hogan**  
+3. Parla di nuovo con **Mack Nick**  
 4. Parla con **Marcus Logos** all’Edificio Centrale - B1  
 5. Parla con **Leonix** al 1º piano, ti darà la **Sfera di Luce**  
 6. Parla nuovamente con **Marcus Logos**
