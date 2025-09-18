@@ -100,7 +100,7 @@ Disponibile dopo la storia principale.
 ### Come funziona:
 
 - Appare una volta al giorno in **4 caverne** nel Regno degli Incarnus
-- Alla **2ª e 4ª vittoria**, ottieni oggetti chiave → vai da **Ruboro** (Edificio Centrale - B1) per ottenerlo
+- Alla **2ª e 4ª vittoria**, ottieni oggetti chiave → vai da **Marcus Logos** (Edificio Centrale - B1) per ottenerlo
 - Dopo averlo sbloccato, il ciclo ricomincia dal giorno 1 e riceverai **3 Pietre di Incarnus** ogni volta
 
 <img width="1200" height="1120" alt="image" src="https://github.com/user-attachments/assets/2a240b18-050d-4d65-8a37-6ba429d789dd" />
