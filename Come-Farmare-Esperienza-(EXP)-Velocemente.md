@@ -8,7 +8,7 @@ Il metodo più efficace per ottenere grandi quantità di **esperienza** è l’u
 ## 💿 Disco Metallico
 
 - 🎯 **Come ottenerlo**:  
-  Si ottiene dopo aver **liberato Silver** dalla **Bara Ghiacciata ** presso il **Cimitero Congelato**, nella zona del **Parco Polare**.
+  Si ottiene dopo aver **liberato Silver** dalla **Bara Ghiacciata** al **Parco Polare** (quest di storia).
 
 - 📍 **Posizione esatta** nel video:  
   [YouTube – Vai al minuto 7:58](https://www.youtube.com/watch?v=QkgZzQ3Ef5M&t=478)
