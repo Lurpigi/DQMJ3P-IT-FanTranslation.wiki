@@ -26,7 +26,7 @@ Attiva un codice che, sintetizzando due mostri, crea **tre mostri casuali**, inc
 
 I mostri ottenuti tramite il cheat **sono marcati come invalidi**:
 - ❌ Non possono essere usati nelle battaglie online o tramite StreetPass.
-- ⚠️ L'invalidità è permanente e **si trasmette per fusione**.
+- ⚠️ L'invalidità è permanente e **si trasmette per sintesi**.
 
 ```ini
 [Fusion randomizer]
