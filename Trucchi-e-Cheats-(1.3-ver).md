@@ -12,11 +12,8 @@ Con questo plugin, **ogni contenuto inutilizzabile è sbloccato**: dai mostri pr
 🔗 **[GitHub - Anthcny/DQMJ3P-unobtainable-monsters](https://github.com/Anthcny144/DQMJ3P-unobtainable-monsters)**
 
 📌 **Attenzione:**  
-- Funziona solo su **console 3DS modificate** oppure su **Lime3DS**  
+- Funziona solo su **console 3DS modificate** oppure su **Azahar** o **Lime3DS**  
 - **Non è compatibile con Citra!**  
-- Se usi un emulatore, devi passare a questo fork:  
-🔗 [**Lime3DS-DQMJ3P fork di Lurpigi**](https://github.com/Lurpigi/lime3ds-dqmj3p/releases)
-
 ---
 
 ## 🧪 Fusion Randomizer
