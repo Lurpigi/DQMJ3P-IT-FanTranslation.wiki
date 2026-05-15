@@ -14,6 +14,7 @@ Con questo plugin, **ogni contenuto inutilizzabile è sbloccato**: dai mostri pr
 📌 **Attenzione:**  
 - Funziona solo su **console 3DS modificate** oppure su **Azahar** o **Lime3DS**  
 - **Non è compatibile con Citra!**  
+- **Crasha** se usato con **Vulkan** su PC e **OpenGL** su Android (Bisogna usare **OpenGL** su pc)
 ---
 
 ## 🧪 Fusion Randomizer
